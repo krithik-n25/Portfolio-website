@@ -8,7 +8,7 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
-    period: "Jan 2025 – Present",
+    period: "Jan 2026 – June 2026",
     role: "AI/ML Engineer Intern",
     org: "Royal Technosoft P. Limited · Hybrid",
     points: [
